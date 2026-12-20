@@ -1,0 +1,16 @@
+# Rust build artifacts
+/target/
+/dist/
+*.pdb
+*.exe
+
+# Crash dumps & logs
+*.dmp
+*.log
+
+# IDE / OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
